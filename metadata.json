@@ -1,0 +1,5 @@
+{
+  "name": "Conspiracy Hub",
+  "description": "An application that explores popular conspiracy theories, providing key points, facts, and references. Users can search for theories, and generate and download AI-powered visual summaries.",
+  "requestFramePermissions": []
+}
